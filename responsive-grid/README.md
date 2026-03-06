@@ -27,7 +27,7 @@ In deze oefening maken we gebruik van 3 break-points:
 * **Medium screens**: schermbreedtes tussen 500px en 600px
 * **Small screens**: schermbreedtes smaller dan 500px
 
-### Large en medium screens
+### Layout algoritmes
 
 Bij small screens wordt gebruik gemaakt van flexbox voor layouting. Bij medium en large screens maken we gebruik van een CSS grid.
 
